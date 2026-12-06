@@ -1,1 +1,81 @@
+# ==========================================
+# Secrets & Environment Variables (NFR-02)
+# ==========================================
 .env
+.env.*
+!.env.example
+
+# ==========================================
+# Node, TypeScript & Package Managers
+# ==========================================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+dist/
+build/
+*.tsbuildinfo
+
+# ==========================================
+# Local SQLite Databases
+# ==========================================
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db-wal
+
+# ==========================================
+# React Native & Metro Bundler
+# ==========================================
+.metro-health-check*
+*.jsbundle
+*.bundle
+.expo/
+
+# ==========================================
+# Android (Gradle & Android Studio)
+# ==========================================
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+*.apk
+*.aab
+*.ap_
+*.dex
+*.keystore
+!android/app/debug.keystore
+
+# ==========================================
+# Windows (Visual Studio, MSBuild & NuGet)
+# ==========================================
+windows/x64/
+windows/x86/
+windows/ARM64/
+windows/Generated Files/
+windows/packages/
+AppPackages/
+BundleArtifacts/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.vcxproj.user
+[Dd]ebug/
+[Rr]elease/
+
+# ==========================================
+# Testing & Coverage (Jest / Maestro)
+# ==========================================
+coverage/
+.maestro/
+maestro-reports/
+
+# ==========================================
+# OS & IDE Files
+# ==========================================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
