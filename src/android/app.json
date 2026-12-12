@@ -1,4 +1,27 @@
 {
-  "name": "WhatYaDoingAndroid",
-  "displayName": "WhatYaDoingAndroid"
+  "expo": {
+    "name": "WhatYaDoing?",
+    "slug": "whatyadoing",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "platforms": ["android"],
+    "android": {
+      "package": "com.whatyadoing.app"
+    },
+    "plugins": [
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "minSdkVersion": 29
+          }
+        }
+      ],
+      "expo-sqlite",
+      "@react-native-community/datetimepicker",
+      "expo-font",
+      "expo-asset"
+    ]
+  }
 }

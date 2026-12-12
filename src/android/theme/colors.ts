@@ -1,0 +1,17 @@
+export const colors = {
+  ink: '#342732',
+  muted: '#897D86',
+  border: '#E8E0E5',
+  surface: '#FFFFFF',
+  canvas: '#FCFAF9',
+  primary: '#613B55',
+  high: '#C97969',
+  highBackground: '#F7EDEA',
+  medium: '#C29431',
+  mediumBackground: '#F8F1DF',
+  low: '#5E9A7D',
+  lowBackground: '#E8F2ED',
+  danger: '#B42318',
+  progressTrack: '#8E7084',
+  progressFill: '#F1CF87',
+};

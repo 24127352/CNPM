@@ -1,0 +1,38 @@
+name: Android CI
+
+on:
+  pull_request:
+    paths:
+      - "src/android/**"
+      - ".github/workflows/android-ci.yml"
+  push:
+    branches:
+      - main
+    paths:
+      - "src/android/**"
+      - ".github/workflows/android-ci.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  android:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: src/android
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: lts/*
+          cache: npm
+          cache-dependency-path: src/android/package-lock.json
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm run lint
+      - run: npm run test:coverage
+      - uses: actions/upload-artifact@v4
+        with:
+          name: android-coverage
+          path: src/android/coverage/
